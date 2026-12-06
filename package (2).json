@@ -1,0 +1,22 @@
+{
+  "name": "lab16-express",
+  "version": "1.0.0",
+  "description": "Лабораторная работа №16: Исследование методов создания простого сервера с использованием Express.js",
+  "author": "Бартош Любомила, группа 477 (ББМО-01-23)",
+  "license": "ISC",
+  "scripts": {
+    "task1": "node task1.js",
+    "task2": "node task2.js",
+    "task3": "node task3.js",
+    "task4": "node task4.js",
+    "task5": "node task5.js"
+  },
+  "dependencies": {
+    "bcryptjs": "^2.4.3",
+    "compression": "^1.7.4",
+    "express": "^4.19.2",
+    "joi": "^17.13.3",
+    "jsonwebtoken": "^9.0.2",
+    "swagger-ui-express": "^5.0.1"
+  }
+}
